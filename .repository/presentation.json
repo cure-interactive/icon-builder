@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Desktop utility for building Windows ICO files from PNG layers.",
+  "icon": "icon.png"
+}
